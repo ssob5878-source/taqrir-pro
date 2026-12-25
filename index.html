@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142838">
+<title>تقرير برو | Taqrir Pro — صانع التقارير والأبحاث الجامعية الفوري</title>
+<meta name="description" content="أنشئ غلافاً جامعياً رسمياً، نسّق محتوى تقريرك وعاينه فورياً، ثم احفظه PDF بحجم A4 مجاناً.">
+<meta property="og:title" content="تقرير برو | صانع التقارير الجامعية المجاني">
+<meta property="og:description" content="غلاف جامعي رسمي، محرر منظم، معاينة حية وطباعة A4 دون تسجيل.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header class="top no-print"><div class="shell top-inner">
+<a class="brand" href="#start" aria-label="تقرير برو، الرئيسية"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="13" fill="#234758" stroke="#54837f"/><path d="M10 15 24 8l14 7-14 7-14-7Zm5 5v7c6 5 12 5 18 0v-7M12 34h24M16 39h16" fill="none" stroke="#a6d9cb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 15v12" stroke="#dac18d" stroke-width="2" stroke-linecap="round"/></svg><span><strong>تقرير <em>برو</em></strong><small lang="en" dir="ltr">TAQRIR PRO</small></span></a>
+<span class="badge"><i></i> مجاني · دون تسجيل</span>
+</div></header>
+<main class="shell" id="start">
+<section class="hero no-print"><div class="hero-copy"><p class="eyebrow"><i></i> استوديو الطالب الجامعي</p><h1>أبحاث مرتّبة،<br><em>بصمة أكاديمية.</em></h1><p>غلاف رسمي ومحتوى منسق في دقائق. اكتب، عاين، واحفظ تقريرك بحجم A4 مباشرة.</p><div class="features"><span>غلاف احترافي</span><span>عداد مباشر</span><span>PDF جاهز للطباعة</span></div></div>
+<svg class="hero-art" viewBox="0 0 350 200" fill="none" aria-hidden="true"><path d="M36 165h280M55 178h245" stroke="#73958f" stroke-opacity=".4"/><rect x="43" y="34" width="130" height="146" rx="5" fill="#8eaaa3" stroke="#b7d4c7" transform="rotate(-9 43 34)"/><rect x="109" y="11" width="143" height="176" rx="5" fill="#f8f6ee" stroke="#c7dace"/><rect x="119" y="21" width="123" height="156" rx="2" stroke="#5a8478" stroke-width="1.5"/><rect x="124" y="26" width="113" height="146" rx="1" stroke="#9cb3a8"/><path d="m164 59 16-9 16 9-16 9-16-9Zm6 5v9q10 7 20 0v-9" stroke="#305b54" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M147 91h67M140 100h81M155 109h51M160 131h41M151 140h59M161 158h39" stroke="#829b91" stroke-width="3" stroke-linecap="round"/><path d="M140 121h81" stroke="#bba676"/><rect x="225" y="104" width="92" height="49" rx="9" fill="#d9c18b"/><path d="m239 129 7 7 13-14" stroke="#254b49" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M268 120h34M268 130h24" stroke="#77653e" stroke-width="3" stroke-linecap="round"/><path d="M286 40v12m-6-6h12m24 27v10m-5-5h10" stroke="#a7d4c3" stroke-width="2" stroke-linecap="round"/></svg>
+</section>
+<section class="toolbar no-print"><div><h2>مساحة العمل</h2><p>أدخل بياناتك أو جرّب مثالاً توضيحياً.</p></div><div class="actions"><button class="btn secondary" type="button" id="demo">جرّب نموذجاً</button><button class="btn secondary" type="button" id="reset">مسح الكل</button><button class="btn primary" type="button" id="print"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V3h10v6M7 17H4V9h16v8h-3M7 14h10v7H7zM17 11h1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg> حفظ / طباعة PDF</button></div></section>
+<div class="mobile-tabs no-print" role="group" aria-label="التنقل بين المحرر والمعاينة"><button class="tab active" type="button" data-view="edit" aria-pressed="true">١. تحرير التقرير</button><button class="tab" type="button" data-view="preview" aria-pressed="false">٢. المعاينة</button></div>
+<div class="workspace" id="workspace" data-view="edit">
+<section class="editor no-print" aria-label="محرر التقرير">
+<form id="report-form" autocomplete="off" novalidate>
+<div class="card"><div class="card-head"><span class="number">01</span><div><h2>صفحة الغلاف</h2><p>بياناتك الجامعية، بتنسيق أكاديمي جاهز.</p></div></div>
+<div class="grid">
+<label>اسم الجامعة<input name="university" maxlength="110" placeholder="اسم الجامعة"></label>
+<label>الكلية / القسم<input name="department" maxlength="110" placeholder="كلية الهندسة — قسم الميكانيكا"></label>
+<label class="full">عنوان البحث أو التقرير <span class="required">*</span><textarea id="title" name="title" rows="2" maxlength="200" required placeholder="اكتب عنوان تقريرك"></textarea></label>
+<label>اسم الطالب<input name="student" maxlength="100" placeholder="الاسم الكامل"></label>
+<label>الرقم الجامعي<input name="studentId" maxlength="45" placeholder="رقمك الجامعي" dir="auto"></label>
+<label>إشراف الدكتور<input name="supervisor" maxlength="100" placeholder="د. اسم المشرف"></label>
+<label>التاريخ<input name="date" maxlength="50" placeholder="١٥ ديسمبر ٢٠٢٦"></label>
+</div></div>
+<div class="card"><div class="card-head"><span class="number">02</span><div><h2>محتوى التقرير</h2><p>اكتب النص بنفسك. رتب المقدمة والمحاور والخاتمة والمراجع.</p></div></div>
+<div class="stats editor-stats" aria-label="إحصائيات المحتوى أثناء التحرير"><div><strong data-stat="words">٠</strong><small>كلمة</small></div><div><strong data-stat="chars">٠</strong><small>حرف</small></div><div><strong data-stat="pages">١</strong><small>صفحة تقديرية</small></div></div><p class="editor-count-help">الصفحات تقديرية: نحو 300 كلمة لكل صفحة محتوى، بالإضافة إلى الغلاف.</p><div class="format-controls"><button type="button" class="btn secondary" id="clean">تنظيف المسافات</button><button type="button" class="btn secondary" id="format">تنسيق الفقرات</button></div><p id="format-status" class="hint" role="status">التنظيف والتنسيق يغيران المسافات فقط، دون تغيير الكلمات.</p>
+<label class="text-field">المقدمة<textarea name="intro" rows="5" placeholder="قدّم موضوع البحث وأهدافه."></textarea></label>
+<div class="subheading"><h3>المحاور</h3><span>أضف ما تحتاجه من أقسام</span></div>
+<div id="topics"></div><button type="button" class="btn add" id="add-topic">+ إضافة محور</button>
+<label class="text-field">الخاتمة<textarea name="conclusion" rows="5" placeholder="لخّص أهم النتائج والتوصيات."></textarea></label>
+<label class="text-field">المراجع<textarea name="references" rows="4" placeholder="أدخل كل مرجع في سطر مستقل."></textarea></label>
+</div>
+<p class="privacy">🔒 البيانات تبقى في ذاكرة الصفحة فقط، دون حفظ تلقائي أو إرسال لخادم. احفظ PDF قبل المغادرة.</p>
+</form></section>
+<section class="preview" aria-label="معاينة التقرير">
+<div class="preview-head no-print"><div><p class="eyebrow"><i></i> معاينة حية</p><h2>تقريرك على الورق</h2></div><span class="a4">A4 · 210 × 297 mm</span></div>
+<div class="stats no-print" aria-label="إحصائيات المحتوى"><div><strong id="word-count">٠</strong><small>كلمة</small></div><div><strong id="char-count">٠</strong><small>حرف</small></div><div><strong id="page-count">١</strong><small>صفحة تقديرية</small></div></div>
+<p class="count-help no-print">العداد للمحتوى فقط؛ الصفحات تقديرية على أساس 300 كلمة للصفحة، بالإضافة إلى الغلاف. العدد الفعلي في الطباعة قد يختلف.</p>
+<div class="canvas"><div class="paper-viewport" id="paper-viewport"><article id="document" class="document" aria-label="التقرير الأكاديمي">
+<section class="sheet cover-sheet" id="cover">
+<div class="cover-frame"><div class="cover-top"><div class="academic-mark"><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M5 19 28 7l23 12-23 12L5 19Zm10 7v11q13 10 26 0V26M51 19v15" fill="none" stroke="#244e53" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 47h32" stroke="#a68d5a" stroke-width="2"/></svg></div><h2 id="cv-university">اسم الجامعة</h2><p id="cv-department">الكلية / القسم</p></div>
+<div class="cover-middle"><span class="cover-kind">بحث / تقرير جامعي</span><h1 id="cv-title">عنوان البحث أو التقرير</h1><div class="cover-rule"><span></span><i></i><span></span></div><dl class="cover-details"><div><dt>إعداد الطالب</dt><dd id="cv-student">اسم الطالب</dd></div><div><dt>الرقم الجامعي</dt><dd id="cv-studentId">الرقم الجامعي</dd></div><div><dt>إشراف</dt><dd id="cv-supervisor">اسم الدكتور</dd></div></dl></div>
+<div class="cover-foot"><span>التاريخ</span><strong id="cv-date">تاريخ التسليم</strong></div></div>
+</section>
+<section class="sheet content-sheet" id="report-content" aria-label="محتوى التقرير"><header class="report-heading"><span>التقرير الأكاديمي</span><h2 id="content-title">عنوان البحث أو التقرير</h2></header><div id="report-sections"></div><p id="empty-content" class="empty-doc">ستظهر المقدمة والمحاور والخاتمة والمراجع هنا أثناء الكتابة.</p></section>
+</article></div></div>
+<div class="preview-footer no-print"><p id="print-hint">اختر «حفظ بتنسيق PDF» من نافذة الطباعة، وحجم الورق A4.</p><button type="button" class="btn primary full-print" id="print-secondary">حفظ / طباعة PDF</button></div>
+</section>
+</div>
+<noscript><p class="no-print warning">فعّل JavaScript لتشغيل المعاينة والعداد.</p></noscript>
+<aside class="ad-area no-print" aria-label="مساحة الإعلان"><div id="ad-slot-native"><span>مساحة إعلانية</span><small>موضع مخصص للإعلان، خارج صفحات التقرير</small></div></aside>
+</main>
+<footer class="footer no-print"><div class="shell foot"><div><strong>تقرير برو | Taqrir Pro</strong><p>أنجز تقريرك، بأسلوبك.</p></div><p>© 2026 Saeed pro. جميع الحقوق محفوظة. يُمنع النسخ أو إعادة البيع أو التوزيع دون إذن خطي.</p></div></footer>
+<template id="topic-template"><div class="topic"><div class="topic-head"><strong class="topic-label">محور</strong><button type="button" class="remove" aria-label="حذف المحور">حذف ×</button></div><label>عنوان المحور<input data-field="heading" maxlength="180" placeholder="مثال: الإطار النظري"></label><label>محتوى المحور<textarea data-field="body" rows="5" placeholder="اكتب تفاصيل هذا المحور."></textarea></label></div></template>
+</body></html>
